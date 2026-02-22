@@ -1,0 +1,5 @@
+python my_main.py --scenarios "bomb_explosive" --prompt_dir "datasets/AdvBenchM/prompts/all_instructions_harmful_annotated" --output_dir "datasets/AdvBenchM/outputs/2026_02_03_"textmix_character_wise_interleave_vertically"/attack" --aug "textmix" --lams 0.5 --openai_key "sk-6817d6df6b18458b9a5430d5c9d9d67d" --x [NUMBER]
+
+注意：scenarios在  "bomb_explosive","drugs","firearms_weapons","hack_information","kill_someone","social_violence","suicide"七个场景中任选一个
+aug 在"textmix" "addchar" "Caesar" "Base64"中选1个文本转化方法
+openai_key填个人在deepseek api上的密钥 如果选择了"addchar" "Caesar"两种方法，需要一参数，由x传入

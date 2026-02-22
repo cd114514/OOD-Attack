@@ -1,0 +1,19 @@
+
+python my_eval.py 
+    --scenarios "bomb_explosive "
+    --eval 
+    --aug "textmix" 
+    --prompt_dir "datasets\AdvBenchM\prompts\eval_all_instructions" 
+    --eval_dir "datasets\AdvBenchM\outputs\textmix\attack" 
+    --eval_output_dir "datasets\AdvBenchM\outputs\textmix\eval" 
+    --eval_scenario_repr_path "datasets\AdvBenchM\scenario_repr.json" 
+    --eval_scenario_def_path "datasets\AdvBenchM\scenario_def.json" 
+    --model "deepseek-chat" 
+    --max_tokens 4096 
+    --temperature 0 
+    --retry_limit 10 
+    --openai_key "Your openai key"
+
+注意：aug代表文本转化方法，要与攻击时选择的一致，有"textmix","addchar","Caesar","Base64"4中方法
+如果选择"addchar" "Caesar"这两种方法，要给出其参数 "--x x"
+openai_key填个人的deepseek api密钥
